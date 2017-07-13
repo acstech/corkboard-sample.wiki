@@ -8,7 +8,9 @@ Our front-end utilizes the awesome Vue.js framework to showcase our API's differ
 
 ## Initial Build Setup
 
-Uses the webpack scaffolding:
+The front-end uses the webpack scaffolding for bundling project files.  The following commands will get the application ready for both development and production environments.
+
+*NOTE*: This will only prepare the front-end. Check our API docs for its setup process. Once you have both the back-end and front-end setup completed, you should be almost good to go!
 
 ``` bash
 # install dependencies
