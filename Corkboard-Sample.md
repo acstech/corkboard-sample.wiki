@@ -25,4 +25,9 @@ npm run build
 # build for production and view the bundle analyzer report
 npm run build --report
 ```
+
+***
+
 The front-end local server is set to port 8081 and has its local server proxy to our API set to 8080 to prevent conflicts.  You are welcome to change either port configuration as long as the front-end and API ports are different.
+
+**Reminder:** Make sure the API is properly set up and running before starting the front-end development server!
