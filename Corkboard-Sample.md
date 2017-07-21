@@ -10,7 +10,7 @@ Our front-end utilizes the awesome Vue.js framework to showcase our API's differ
 
 The front-end uses the webpack scaffolding for bundling project files.  The following commands will get the application ready for both development and production environments.
 
-*NOTE*: This will only prepare the front-end. Check our API docs for its setup process. Once you have both the back-end and front-end setup completed, you should be almost good to go!
+*NOTE*: This will only prepare the front-end. Check our API docs for its setup process. Once you have both the back-end and front-end setup completed, you should be good to go!
 
 ``` bash
 # install dependencies
@@ -25,3 +25,4 @@ npm run build
 # build for production and view the bundle analyzer report
 npm run build --report
 ```
+The front-end local server is set to port 8081 and has its local server proxy to our API set to 8080 to prevent conflicts.  You are welcome to change either port configuration as long as the front-end and API ports are different.
