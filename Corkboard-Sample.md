@@ -6,9 +6,15 @@ This repository is the home of the sample front-end for the ACS Technologies Cor
 
 Our front-end utilizes the awesome Vue.js framework to showcase our API's different features.  To learn more about the wonders of Vue.js, check out their [documentation](https://vuejs.org/v2/guide/).
 
+###  Installation of the Project
+
+The Corkboard Sample project should be cloned into your {user}/git/ directory.
+
 ## Initial Build Setup
 
 The front-end uses the webpack scaffolding for bundling project files.  The following commands will get the application ready for both development and production environments.
+
+**Be sure to have node version >= 4.0.0 and npm version >=3.0.0 installed on your machine prior to following these installation steps. If you do not have Node.js, you can download it [here](https://nodejs.org/en/).**
 
 *NOTE*: This will only prepare the front-end. Check our [API docs](https://github.com/acstech/corkboard/wiki) for its setup process. Once you have both the back-end and front-end setup completed, you should be good to go!
 
